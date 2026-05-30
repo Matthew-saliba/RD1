@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44524598826d7044e9fff8a56151a82f, type: 3}
+  m_Name: Boss_btgraph
+  m_EditorClassIdentifier: 
+  entryNodeGUID: 32322a1d-7dce-4b99-8465-83cf0b66e841
+  nodeData:
+  - GUID: 66c53207-5c7d-47c6-be5d-64470bc4afdf
+    name: Sequence
+    type: 2
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 674, y: 135}
+    leafMethod: 
+  - GUID: 61f39719-01c1-47f8-bbdf-b3a3caae9779
+    name: Sequence
+    type: 2
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 674, y: 313}
+    leafMethod: 
+  - GUID: 9815f29c-89ae-4895-b43b-c876c2e2cc03
+    name: Sequence
+    type: 2
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 674, y: 475}
+    leafMethod: 
+  - GUID: 1af0272c-3d37-4219-ba8a-704780d211e6
+    name: Is Aggressive
+    type: 1
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 1024, y: 73}
+    leafMethod: IsAggressive
+  - GUID: 19b0787e-1c4d-48e2-bacc-80513928ad88
+    name: Counter Aggressive
+    type: 1
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 1024, y: 189}
+    leafMethod: CounterAggressive
+  - GUID: 03eed51e-6816-403f-aef6-6c14375bb54d
+    name: Counter Defensive
+    type: 1
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 1024, y: 395}
+    leafMethod: CounterDefensive
+  - GUID: 9ad0c99a-ed7c-4fe7-a078-473ee09cdb31
+    name: Counter Evasive
+    type: 1
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 1024, y: 611}
+    leafMethod: CounterEvasive
+  - GUID: fb158278-547e-43a0-8d79-042bb8832535
+    name: Is Evasive
+    type: 1
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 1024, y: 513}
+    leafMethod: IsEvasive
+  - GUID: f456ef92-dd93-49b5-827a-551bd66d275a
+    name: Selector
+    type: 3
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 285, y: 200}
+    leafMethod: 
+  - GUID: 5f998019-11f2-41ee-92d4-3e87fd7b9071
+    name: Is Defensive
+    type: 1
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 1024, y: 284}
+    leafMethod: IsDefensive
+  nodeLinks:
+  - baseNodeGUID: 32322a1d-7dce-4b99-8465-83cf0b66e841
+    outputPortIndex: 0
+    portName: Start
+    targetNodeGUID: f456ef92-dd93-49b5-827a-551bd66d275a
+    inputPortIndex: 0
+  - baseNodeGUID: f456ef92-dd93-49b5-827a-551bd66d275a
+    outputPortIndex: 0
+    portName: Child 0
+    targetNodeGUID: 66c53207-5c7d-47c6-be5d-64470bc4afdf
+    inputPortIndex: 0
+  - baseNodeGUID: f456ef92-dd93-49b5-827a-551bd66d275a
+    outputPortIndex: 1
+    portName: Child 1
+    targetNodeGUID: 61f39719-01c1-47f8-bbdf-b3a3caae9779
+    inputPortIndex: 0
+  - baseNodeGUID: f456ef92-dd93-49b5-827a-551bd66d275a
+    outputPortIndex: 2
+    portName: Child 2
+    targetNodeGUID: 9815f29c-89ae-4895-b43b-c876c2e2cc03
+    inputPortIndex: 0
+  - baseNodeGUID: 66c53207-5c7d-47c6-be5d-64470bc4afdf
+    outputPortIndex: 0
+    portName: Child 0
+    targetNodeGUID: 1af0272c-3d37-4219-ba8a-704780d211e6
+    inputPortIndex: 0
+  - baseNodeGUID: 66c53207-5c7d-47c6-be5d-64470bc4afdf
+    outputPortIndex: 1
+    portName: Child 1
+    targetNodeGUID: 19b0787e-1c4d-48e2-bacc-80513928ad88
+    inputPortIndex: 0
+  - baseNodeGUID: 61f39719-01c1-47f8-bbdf-b3a3caae9779
+    outputPortIndex: 0
+    portName: Child 0
+    targetNodeGUID: 5f998019-11f2-41ee-92d4-3e87fd7b9071
+    inputPortIndex: 0
+  - baseNodeGUID: 61f39719-01c1-47f8-bbdf-b3a3caae9779
+    outputPortIndex: 1
+    portName: Child 1
+    targetNodeGUID: 03eed51e-6816-403f-aef6-6c14375bb54d
+    inputPortIndex: 0
+  - baseNodeGUID: 9815f29c-89ae-4895-b43b-c876c2e2cc03
+    outputPortIndex: 0
+    portName: Child 0
+    targetNodeGUID: fb158278-547e-43a0-8d79-042bb8832535
+    inputPortIndex: 0
+  - baseNodeGUID: 9815f29c-89ae-4895-b43b-c876c2e2cc03
+    outputPortIndex: 1
+    portName: Child 1
+    targetNodeGUID: 9ad0c99a-ed7c-4fe7-a078-473ee09cdb31
+    inputPortIndex: 0

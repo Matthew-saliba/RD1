@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44524598826d7044e9fff8a56151a82f, type: 3}
+  m_Name: Boss_BT_btgraph
+  m_EditorClassIdentifier: 
+  entryNodeGUID: dc13a9d1-15d1-42f8-ab26-593db1c3689d
+  nodeData:
+  - GUID: b751aa3c-72bf-48e2-bcde-40c22a4e9b36
+    name: Selector
+    type: 3
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 261, y: 200}
+    leafMethod: 
+  - GUID: 9a06a6e2-4b92-478f-8571-452cd5f8a8a7
+    name: Is Aggressive
+    type: 1
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 959, y: -67}
+    leafMethod: IsAggressive
+  - GUID: d852ad37-89b4-4b35-850b-95d37eaee52a
+    name: Sequence
+    type: 2
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 626, y: 10}
+    leafMethod: 
+  - GUID: 35cfb0c3-8675-4a9a-b27b-aecc50b41daa
+    name: Counter Aggressive
+    type: 1
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 959, y: 67}
+    leafMethod: CounterAggressive
+  - GUID: 68c31c4e-2627-41a2-9ade-6d71895c7f88
+    name: Sequence
+    type: 2
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 626, y: 431}
+    leafMethod: 
+  - GUID: 446d01da-f620-4dde-a7b7-29c1ca35ba18
+    name: Sequence
+    type: 2
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 626, y: 218}
+    leafMethod: 
+  - GUID: 25ecb89d-4ad5-4516-8a38-eb4618d42da3
+    name: Is Defensive
+    type: 1
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 959, y: 180}
+    leafMethod: IsDefensive
+  - GUID: a35efc1d-51fc-44e9-9504-5a472acf9680
+    name: Counter Defensive
+    type: 1
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 959, y: 293}
+    leafMethod: CounterDefensive
+  - GUID: 991e91ce-3a8b-43cd-8fd4-4d80f16fb794
+    name: Is Evasive
+    type: 1
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 959, y: 393}
+    leafMethod: IsEvasive
+  - GUID: c7d59f58-d0cc-46dd-9640-b8b48d10ad65
+    name: Counter Evasive
+    type: 1
+    random: 0
+    loopThroughAll: 0
+    inverted: 0
+    position: {x: 959, y: 526}
+    leafMethod: CounterEvasive
+  nodeLinks:
+  - baseNodeGUID: dc13a9d1-15d1-42f8-ab26-593db1c3689d
+    outputPortIndex: 0
+    portName: Start
+    targetNodeGUID: b751aa3c-72bf-48e2-bcde-40c22a4e9b36
+    inputPortIndex: 0
+  - baseNodeGUID: b751aa3c-72bf-48e2-bcde-40c22a4e9b36
+    outputPortIndex: 1
+    portName: Child 1
+    targetNodeGUID: d852ad37-89b4-4b35-850b-95d37eaee52a
+    inputPortIndex: 0
+  - baseNodeGUID: b751aa3c-72bf-48e2-bcde-40c22a4e9b36
+    outputPortIndex: 1
+    portName: Child 1
+    targetNodeGUID: d852ad37-89b4-4b35-850b-95d37eaee52a
+    inputPortIndex: 0
+  - baseNodeGUID: d852ad37-89b4-4b35-850b-95d37eaee52a
+    outputPortIndex: 0
+    portName: Child 0
+    targetNodeGUID: 9a06a6e2-4b92-478f-8571-452cd5f8a8a7
+    inputPortIndex: 0
+  - baseNodeGUID: d852ad37-89b4-4b35-850b-95d37eaee52a
+    outputPortIndex: 1
+    portName: Child 1
+    targetNodeGUID: 35cfb0c3-8675-4a9a-b27b-aecc50b41daa
+    inputPortIndex: 0
+  - baseNodeGUID: 446d01da-f620-4dde-a7b7-29c1ca35ba18
+    outputPortIndex: 0
+    portName: Child 0
+    targetNodeGUID: 25ecb89d-4ad5-4516-8a38-eb4618d42da3
+    inputPortIndex: 0
+  - baseNodeGUID: 446d01da-f620-4dde-a7b7-29c1ca35ba18
+    outputPortIndex: 1
+    portName: Child 1
+    targetNodeGUID: a35efc1d-51fc-44e9-9504-5a472acf9680
+    inputPortIndex: 0
+  - baseNodeGUID: 68c31c4e-2627-41a2-9ade-6d71895c7f88
+    outputPortIndex: 0
+    portName: Child 0
+    targetNodeGUID: 991e91ce-3a8b-43cd-8fd4-4d80f16fb794
+    inputPortIndex: 0
+  - baseNodeGUID: 68c31c4e-2627-41a2-9ade-6d71895c7f88
+    outputPortIndex: 1
+    portName: Child 1
+    targetNodeGUID: c7d59f58-d0cc-46dd-9640-b8b48d10ad65
+    inputPortIndex: 0
